@@ -5,4 +5,8 @@ print("Nodes:", G.nodes())
 print("Edges:", G.edges())
 print("Is DAG?", bx.is_directed_acyclic_graph(G))
 print("SCCs:", bx.strongly_connected_components(G))
-print("Topo (should be empty if cycle):", bx.topological_sort(G))
+try:
+    topo = bx.topological_sort(G)
+except bx.NetworkXUnfeasible:
+    topo = None
+print("Topo (None when cycle):", topo)

@@ -4,11 +4,13 @@ A fast, C++ Boost.Graph–backed directed graph with a NetworkX-like API, expose
 
 This is a pragmatic drop-in for the subset of NetworkX used by DaCe.
 
-## Build (editable)
+## Build
 
 ```bash
+sudo apt update
+sudo apt install -y python3-dev libboost-graph-dev
 pip install -U pip build setuptools wheel
-pip install nanobind scikit-build-core
+pip install -U nanobind scikit-build-core
 pip install -e .
 ```
 
